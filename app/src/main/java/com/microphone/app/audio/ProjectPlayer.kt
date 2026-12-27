@@ -251,7 +251,7 @@ class ProjectPlayer {
                     )
                 )
             }
-        }, "mic-project-player").start()
+        }, "mic-project-player").apply { start() }
     }
 
     fun stop() {
