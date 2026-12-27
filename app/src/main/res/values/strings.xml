@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Микрофон</string>
+    <string name="cancel">Отмена</string>
+    <string name="ok">ОК</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="rename">Переименовать</string>
+    <string name="share">Поделиться</string>
+    <string name="play">Воспроизвести</string>
+    <string name="pause">Пауза</string>
+    <string name="resume">Продолжить</string>
+    <string name="stop">Стоп</string>
+    <string name="close">Закрыть</string>
+
+    <string name="tab_record">Микрофон</string>
+    <string name="tab_studio">Студия</string>
+    <string name="tab_library">Записи</string>
+    <string name="tab_settings">Настройки</string>
+
+    <string name="record_start">Начать запись</string>
+    <string name="record_stop">Остановить и сохранить</string>
+    <string name="record_status_idle">Готов к записи</string>
+    <string name="record_status_recording">Идёт запись</string>
+    <string name="record_status_paused">Запись на паузе</string>
+    <string name="record_permission_needed">Нужно разрешение на микрофон, чтобы записывать голос.</string>
+    <string name="record_permission_button">Разрешить микрофон</string>
+    <string name="record_saved_toast">Запись сохранена: %1$s</string>
+    <string name="record_error">Не удалось запустить микрофон</string>
+    <string name="record_level_desc">Уровень громкости: %1$d процентов</string>
+    <string name="record_clipped">Слишком громко — отодвиньтесь чуть дальше</string>
+
+    <string name="route_wired">Проводные наушники: живое эхо включено</string>
+    <string name="route_bluetooth">Bluetooth-наушники: из-за задержки ОС живое эхо отключено. Эффект применится при прослушивании и экспорте.</string>
+    <string name="route_speaker">Без наушников: живое эхо выключено, чтобы не было свиста. Подключите проводные наушники для живого эхо.</string>
+    <string name="live_monitor_label">Живое эхо в наушниках</string>
+
+    <string name="preset_section_title">Пресет эхо и реверберации</string>
+    <string name="preset_dry">Чистый голос</string>
+    <string name="preset_room">Комната</string>
+    <string name="preset_studio">Студия</string>
+    <string name="preset_poetry_hall">Зал декламации</string>
+    <string name="preset_soft_echo">Мягкое эхо</string>
+    <string name="preset_deep_echo">Глубокое эхо</string>
+    <string name="preset_mountain">Горное ущелье</string>
+    <string name="preset_dome">Купол</string>
+
+    <string name="backing_title">Минусовка / Музыка</string>
+    <string name="backing_pick">Выбрать файл с телефона</string>
+    <string name="backing_none">Не выбрана</string>
+    <string name="backing_clear">Убрать минусовку</string>
+    <string name="backing_loading">Подготовка аудиофайла…</string>
+    <string name="backing_load_failed">Не удалось прочитать этот аудиофайл</string>
+    <string name="backing_volume">Громкость музыки: %1$d%%</string>
+    <string name="backing_ducking">Приглушение под голос: %1$d%%</string>
+    <string name="backing_loop">Повторять по кругу</string>
+
+    <string name="ambient_title">Звуки природы</string>
+    <string name="ambient_group_real">Живые записи (CC0)</string>
+    <string name="ambient_group_synth">Лёгкие встроенные</string>
+    <string name="ambient_none">Без фона</string>
+    <string name="ambient_custom">Свой файл</string>
+    <string name="ambient_real_rain">Дождь (живой)</string>
+    <string name="ambient_real_thunder_rain">Дождь и гром</string>
+    <string name="ambient_real_waterfall">Лесной ручей / водопад</string>
+    <string name="ambient_real_stream">Горная река</string>
+    <string name="ambient_real_water">Течение воды</string>
+    <string name="ambient_real_wind">Ветер (живой)</string>
+    <string name="ambient_real_night">Ночь на природе</string>
+    <string name="ambient_synth_rain">Дождь (лёгкий)</string>
+    <string name="ambient_synth_waterfall">Водопад (лёгкий)</string>
+    <string name="ambient_synth_stream">Ручей (лёгкий)</string>
+    <string name="ambient_synth_wind">Ветер (лёгкий)</string>
+    <string name="ambient_synth_campfire">Костёр</string>
+    <string name="ambient_synth_night">Сверчки ночью</string>
+    <string name="ambient_volume">Громкость природы: %1$d%%</string>
+    <string name="ambient_ducking">Приглушение природы: %1$d%%</string>
+    <string name="ambient_pick_custom">Выбрать свой звук природы</string>
+
+    <string name="studio_no_project">Сначала запишите стих или выберите запись во вкладке «Записи».</string>
+    <string name="studio_active_project">Активная запись: %1$s</string>
+    <string name="studio_sliders_title">Тонкая настройка голоса и эхо</string>
+    <string name="slider_voice_gain">Громкость голоса: %1$d%%</string>
+    <string name="slider_echo_mix">Сила эхо: %1$d%%</string>
+    <string name="slider_echo_delay">Задержка эхо: %1$d мс</string>
+    <string name="slider_echo_feedback">Повторы эхо: %1$d%%</string>
+    <string name="slider_reverb_mix">Сила реверберации: %1$d%%</string>
+    <string name="slider_reverb_size">Размер зала: %1$d%%</string>
+    <string name="slider_warmth">Теплота голоса: %1$+.1f дБ</string>
+    <string name="slider_presence">Чёткость дикции: %1$+.1f дБ</string>
+    <string name="slider_compressor">Плотность (компрессор): %1$d%%</string>
+    <string name="slider_noise_gate">Шумоподавление: %1$d дБ</string>
+    <string name="slider_fade_in">Плавный вход: %1$.1f с</string>
+    <string name="slider_fade_out">Плавное затухание: %1$.1f с</string>
+
+    <string name="export_button_m4a">Сохранить готовый M4A</string>
+    <string name="export_button_wav">Сохранить готовый WAV</string>
+    <string name="export_working">Обработка и сохранение: %1$d%%</string>
+    <string name="export_done">Готово! Сохранено в Музыка/Microphone</string>
+    <string name="export_failed">Ошибка экспорта</string>
+    <string name="seek_back">Назад 5 секунд</string>
+    <string name="seek_forward">Вперёд 5 секунд</string>
+
+    <string name="library_empty">Пока нет записей. Нажмите «Начать запись» во вкладке «Микрофон».</string>
+    <string name="library_open_studio">Открыть в студии</string>
+    <string name="library_delete_confirm">Удалить запись «%1$s»?</string>
+    <string name="library_rename_title">Новое название записи</string>
+    <string name="default_project_title">Запись %1$s</string>
+
+    <string name="settings_language">Язык интерфейса</string>
+    <string name="lang_system">Как в системе</string>
+    <string name="lang_tg">Тоҷикӣ</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+    <string name="settings_export_format">Формат экспорта по умолчанию</string>
+    <string name="settings_mic_source">Источник микрофона</string>
+    <string name="mic_auto">Авто (рекомендуется)</string>
+    <string name="mic_unprocessed">Чистый сигнал (Unprocessed)</string>
+    <string name="mic_voice">Для речи (Voice)</string>
+    <string name="settings_about">О приложении</string>
+    <string name="settings_version">Версия %1$s</string>
+    <string name="settings_credits">Живые звуки природы: общественное достояние / CC0 (Wikimedia Commons).</string>
+
+    <string name="updates_title">Обновления приложения</string>
+    <string name="updates_check">Проверить обновления</string>
+    <string name="updates_checking">Проверка обновлений…</string>
+    <string name="updates_up_to_date">Установлена последняя версия (%1$s)</string>
+    <string name="updates_available">Доступна версия %1$s</string>
+    <string name="updates_download">Скачать и установить</string>
+    <string name="updates_downloading">Загрузка обновления: %1$d%%</string>
+    <string name="updates_verifying">Проверка подписи и SHA-256…</string>
+    <string name="updates_installing">Установка обновления…</string>
+    <string name="updates_installed">Установлена версия %1$s</string>
+    <string name="updates_failed">Не удалось обновить приложение</string>
+    <string name="updates_permission">Разрешите установку из этого источника в настройках Android</string>
+    <string name="updates_open_settings">Открыть настройки</string>
+    <string name="updates_stage_announce">Обновление: %1$s</string>
+
+    <string name="chan_recording">Запись голоса</string>
+    <string name="chan_export">Экспорт аудио</string>
+    <string name="chan_updates">Обновления приложения</string>
+    <string name="notif_recording_active">Идёт запись с микрофона</string>
+    <string name="notif_export_title">Сохранение записи…</string>
+    <string name="notif_export_done">Аудио успешно сохранено</string>
+    <string name="notif_update_downloading">Загрузка обновления %1$s</string>
+    <string name="notif_update_verify">Проверка файла обновления…</string>
+    <string name="notif_update_permission">Требуется разрешение на установку</string>
+    <string name="notif_update_percent">%1$d%%</string>
+</resources>

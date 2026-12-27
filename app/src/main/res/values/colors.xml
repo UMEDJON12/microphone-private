@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mic_bg">#0F1419</color>
+    <color name="mic_surface">#182028</color>
+    <color name="mic_accent">#E6A23C</color>
+</resources>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Microphone</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="rename">Rename</string>
+    <string name="share">Share</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="stop">Stop</string>
+    <string name="close">Close</string>
+
+    <string name="tab_record">Microphone</string>
+    <string name="tab_studio">Studio</string>
+    <string name="tab_library">Recordings</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="record_start">Start recording</string>
+    <string name="record_stop">Stop and save</string>
+    <string name="record_status_idle">Ready to record</string>
+    <string name="record_status_recording">Recording</string>
+    <string name="record_status_paused">Paused</string>
+    <string name="record_permission_needed">Microphone permission is required to record your voice.</string>
+    <string name="record_permission_button">Allow microphone</string>
+    <string name="record_saved_toast">Recording saved: %1$s</string>
+    <string name="record_error">Could not start microphone</string>
+    <string name="record_level_desc">Input level: %1$d percent</string>
+    <string name="record_clipped">Too loud — step back slightly</string>
+
+    <string name="route_wired">Wired headphones: live echo enabled</string>
+    <string name="route_bluetooth">Bluetooth headphones: live echo is off due to OS latency. Effects apply during playback and export.</string>
+    <string name="route_speaker">No headphones: live echo is muted to avoid feedback. Connect wired headphones for live echo.</string>
+    <string name="live_monitor_label">Live echo monitoring</string>
+
+    <string name="preset_section_title">Echo &amp; reverb preset</string>
+    <string name="preset_dry">Clean voice</string>
+    <string name="preset_room">Warm room</string>
+    <string name="preset_studio">Studio</string>
+    <string name="preset_poetry_hall">Poetry hall</string>
+    <string name="preset_soft_echo">Soft echo</string>
+    <string name="preset_deep_echo">Deep echo</string>
+    <string name="preset_mountain">Mountain canyon</string>
+    <string name="preset_dome">Grand dome</string>
+
+    <string name="backing_title">Backing track / Music</string>
+    <string name="backing_pick">Choose audio file</string>
+    <string name="backing_none">None selected</string>
+    <string name="backing_clear">Remove track</string>
+    <string name="backing_loading">Preparing audio file…</string>
+    <string name="backing_load_failed">Could not decode this audio file</string>
+    <string name="backing_volume">Music volume: %1$d%%</string>
+    <string name="backing_ducking">Auto-duck under voice: %1$d%%</string>
+    <string name="backing_loop">Loop continuously</string>
+
+    <string name="ambient_title">Nature sounds</string>
+    <string name="ambient_group_real">Real recordings (CC0)</string>
+    <string name="ambient_group_synth">Lightweight built-in</string>
+    <string name="ambient_none">None</string>
+    <string name="ambient_custom">Custom file</string>
+    <string name="ambient_real_rain">Rain (real)</string>
+    <string name="ambient_real_thunder_rain">Rain &amp; thunder</string>
+    <string name="ambient_real_waterfall">Forest stream / falls</string>
+    <string name="ambient_real_stream">Mountain river</string>
+    <string name="ambient_real_water">Flowing water</string>
+    <string name="ambient_real_wind">Wind (real)</string>
+    <string name="ambient_real_night">Country night</string>
+    <string name="ambient_synth_rain">Rain (light)</string>
+    <string name="ambient_synth_waterfall">Waterfall (light)</string>
+    <string name="ambient_synth_stream">Stream (light)</string>
+    <string name="ambient_synth_wind">Wind (light)</string>
+    <string name="ambient_synth_campfire">Campfire</string>
+    <string name="ambient_synth_night">Night crickets</string>
+    <string name="ambient_volume">Nature volume: %1$d%%</string>
+    <string name="ambient_ducking">Nature ducking: %1$d%%</string>
+    <string name="ambient_pick_custom">Choose custom nature sound</string>
+
+    <string name="studio_no_project">Record a poem first or select one in Recordings.</string>
+    <string name="studio_active_project">Active recording: %1$s</string>
+    <string name="studio_sliders_title">Fine-tune voice &amp; echo</string>
+    <string name="slider_voice_gain">Voice level: %1$d%%</string>
+    <string name="slider_echo_mix">Echo amount: %1$d%%</string>
+    <string name="slider_echo_delay">Echo delay: %1$d ms</string>
+    <string name="slider_echo_feedback">Echo repeats: %1$d%%</string>
+    <string name="slider_reverb_mix">Reverb amount: %1$d%%</string>
+    <string name="slider_reverb_size">Hall size: %1$d%%</string>
+    <string name="slider_warmth">Voice warmth: %1$+.1f dB</string>
+    <string name="slider_presence">Clarity / presence: %1$+.1f dB</string>
+    <string name="slider_compressor">Compressor: %1$d%%</string>
+    <string name="slider_noise_gate">Noise gate: %1$d dB</string>
+    <string name="slider_fade_in">Fade in: %1$.1f s</string>
+    <string name="slider_fade_out">Fade out: %1$.1f s</string>
+
+    <string name="export_button_m4a">Export M4A</string>
+    <string name="export_button_wav">Export WAV</string>
+    <string name="export_working">Processing and saving: %1$d%%</string>
+    <string name="export_done">Done! Saved to Music/Microphone</string>
+    <string name="export_failed">Export failed</string>
+    <string name="seek_back">Back 5 seconds</string>
+    <string name="seek_forward">Forward 5 seconds</string>
+
+    <string name="library_empty">No recordings yet. Tap Start recording on the Microphone tab.</string>
+    <string name="library_open_studio">Open in Studio</string>
+    <string name="library_delete_confirm">Delete recording “%1$s”?</string>
+    <string name="library_rename_title">Rename recording</string>
+    <string name="default_project_title">Recording %1$s</string>
+
+    <string name="settings_language">App language</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_tg">Тоҷикӣ</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+    <string name="settings_export_format">Default export format</string>
+    <string name="settings_mic_source">Microphone source</string>
+    <string name="mic_auto">Auto (recommended)</string>
+    <string name="mic_unprocessed">Unprocessed (raw)</string>
+    <string name="mic_voice">Voice recognition</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_credits">Real nature sounds: Public Domain / CC0 (Wikimedia Commons).</string>
+
+    <string name="updates_title">App updates</string>
+    <string name="updates_check">Check for updates</string>
+    <string name="updates_checking">Checking for updates…</string>
+    <string name="updates_up_to_date">You are up to date (%1$s)</string>
+    <string name="updates_available">Version %1$s is available</string>
+    <string name="updates_download">Download &amp; install</string>
+    <string name="updates_downloading">Downloading update: %1$d%%</string>
+    <string name="updates_verifying">Verifying signature &amp; SHA-256…</string>
+    <string name="updates_installing">Installing update…</string>
+    <string name="updates_installed">Installed version %1$s</string>
+    <string name="updates_failed">Could not update the app</string>
+    <string name="updates_permission">Allow installing apps from this source in Android settings</string>
+    <string name="updates_open_settings">Open settings</string>
+    <string name="updates_stage_announce">Update: %1$s</string>
+
+    <string name="chan_recording">Voice recording</string>
+    <string name="chan_export">Audio export</string>
+    <string name="chan_updates">App updates</string>
+    <string name="notif_recording_active">Recording from microphone</string>
+    <string name="notif_export_title">Saving audio…</string>
+    <string name="notif_export_done">Audio saved successfully</string>
+    <string name="notif_update_downloading">Downloading update %1$s</string>
+    <string name="notif_update_verify">Verifying update package…</string>
+    <string name="notif_update_permission">Install permission required</string>
+    <string name="notif_update_percent">%1$d%%</string>
+</resources>

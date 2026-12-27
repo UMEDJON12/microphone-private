@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle sound waves -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M29,44c-4,6 -4,14 0,20"
+        android:strokeColor="#66E6A23C"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M79,44c4,6 4,14 0,20"
+        android:strokeColor="#66E6A23C"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+    <!-- Microphone capsule -->
+    <path
+        android:fillColor="#E6A23C"
+        android:pathData="M54,28c-6.6,0 -12,5.4 -12,12v14c0,6.6 5.4,12 12,12s12,-5.4 12,-12V40c0,-6.6 -5.4,-12 -12,-12z" />
+    <!-- Cradle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M35,54c0,10.5 8.5,19 19,19s19,-8.5 19,-19"
+        android:strokeColor="#F4F7FA"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5" />
+    <!-- Stand -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,73v9M44,82h20"
+        android:strokeColor="#F4F7FA"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5" />
+</vector>

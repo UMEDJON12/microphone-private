@@ -1,0 +1,15 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+*.p12
+*.jks
+*.keystore
+*.session
+.env
+codegraph.json
+update.json
+*.apk
+*PRIVATE*.zip

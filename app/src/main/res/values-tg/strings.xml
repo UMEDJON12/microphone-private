@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Микрофон</string>
+    <string name="cancel">Бекор кардан</string>
+    <string name="ok">Хуб</string>
+    <string name="save">Нигоҳ доштан</string>
+    <string name="delete">Тоза кардан</string>
+    <string name="rename">Иваз кардани ном</string>
+    <string name="share">Мубодила кардан</string>
+    <string name="play">Шунидан</string>
+    <string name="pause">Таваққуф</string>
+    <string name="resume">Идома додан</string>
+    <string name="stop">Қатъ кардан</string>
+    <string name="close">Пӯшидан</string>
+
+    <string name="tab_record">Микрофон</string>
+    <string name="tab_studio">Студия</string>
+    <string name="tab_library">Сабтҳо</string>
+    <string name="tab_settings">Танзимот</string>
+
+    <string name="record_start">Оғози сабт</string>
+    <string name="record_stop">Қатъ ва нигоҳ доштан</string>
+    <string name="record_status_idle">Омода барои сабт</string>
+    <string name="record_status_recording">Сабт идома дорад</string>
+    <string name="record_status_paused">Сабт дар таваққуф аст</string>
+    <string name="record_permission_needed">Барои сабти овоз иҷозати микрофон лозим аст.</string>
+    <string name="record_permission_button">Иҷозат додани микрофон</string>
+    <string name="record_saved_toast">Сабт нигоҳ дошта шуд: %1$s</string>
+    <string name="record_error">Оғози микрофон муяссар нашуд</string>
+    <string name="record_level_desc">Сатҳи баландии овоз: %1$d фоиз</string>
+    <string name="record_clipped">Хеле баланд — каме дуртар шавед</string>
+
+    <string name="route_wired">Гӯшмонаки симдор: эхои зинда фаъол аст</string>
+    <string name="route_bluetooth">Гӯшмонаки Bluetooth: ба сабаби таъхири низом эхои зинда хомӯш карда шуд. Таъсир ҳангоми шунидан ва содирот илова мешавад.</string>
+    <string name="route_speaker">Бе гӯшмонак: эхои зинда барои пешгирии хуруҷ хомӯш аст. Барои эхои зинда гӯшмонаки симдор пайваст кунед.</string>
+    <string name="live_monitor_label">Эхои зинда дар гӯшмонак</string>
+
+    <string name="preset_section_title">Намуди эхо ва ревербератсия</string>
+    <string name="preset_dry">Овози тоза</string>
+    <string name="preset_room">Ҳуҷра</string>
+    <string name="preset_studio">Студия</string>
+    <string name="preset_poetry_hall">Толори шеър</string>
+    <string name="preset_soft_echo">Эхои нарм</string>
+    <string name="preset_deep_echo">Эхои амиқ</string>
+    <string name="preset_mountain">Дараи кӯҳӣ</string>
+    <string name="preset_dome">Гунбаз</string>
+
+    <string name="backing_title">Минусовка / Мусиқӣ</string>
+    <string name="backing_pick">Интихоби файл аз телефон</string>
+    <string name="backing_none">Интихоб нашудааст</string>
+    <string name="backing_clear">Тоза кардани минусовка</string>
+    <string name="backing_loading">Омодасозии файли аудио…</string>
+    <string name="backing_load_failed">Хондани ин файли аудио имконпазир нашуд</string>
+    <string name="backing_volume">Баландии мусиқӣ: %1$d%%</string>
+    <string name="backing_ducking">Пастшавӣ ҳангоми овоз: %1$d%%</string>
+    <string name="backing_loop">Такрор бо давра</string>
+
+    <string name="ambient_title">Садоҳои табиат</string>
+    <string name="ambient_group_real">Сабтҳои зинда (CC0)</string>
+    <string name="ambient_group_synth">Садоҳои сабуки дарунсохт</string>
+    <string name="ambient_none">Бе замина</string>
+    <string name="ambient_custom">Файли худӣ</string>
+    <string name="ambient_real_rain">Борон (зинда)</string>
+    <string name="ambient_real_thunder_rain">Борон ва раъд</string>
+    <string name="ambient_real_waterfall">Шаршара ва ҷӯйбор</string>
+    <string name="ambient_real_stream">Дарёи кӯҳӣ</string>
+    <string name="ambient_real_water">Резиши об</string>
+    <string name="ambient_real_wind">Шамол (зинда)</string>
+    <string name="ambient_real_night">Шаби табиат</string>
+    <string name="ambient_synth_rain">Борон (сабук)</string>
+    <string name="ambient_synth_waterfall">Шаршара (сабук)</string>
+    <string name="ambient_synth_stream">Ҷӯйбор (сабук)</string>
+    <string name="ambient_synth_wind">Шамол (сабук)</string>
+    <string name="ambient_synth_campfire">Оташдон</string>
+    <string name="ambient_synth_night">Садои шабона</string>
+    <string name="ambient_volume">Баландии садои табиат: %1$d%%</string>
+    <string name="ambient_ducking">Пастшавии садои табиат: %1$d%%</string>
+    <string name="ambient_pick_custom">Интихоби садои табиати худӣ</string>
+
+    <string name="studio_no_project">Аввал шеъре сабт кунед ё аз бахши «Сабтҳо» интихоб намоед.</string>
+    <string name="studio_active_project">Сабти фаъол: %1$s</string>
+    <string name="studio_sliders_title">Танзими дақиқи овоз ва эхо</string>
+    <string name="slider_voice_gain">Баландии овоз: %1$d%%</string>
+    <string name="slider_echo_mix">Қувваи эхо: %1$d%%</string>
+    <string name="slider_echo_delay">Таъхири эхо: %1$d мс</string>
+    <string name="slider_echo_feedback">Такрори эхо: %1$d%%</string>
+    <string name="slider_reverb_mix">Қувваи ревербератсия: %1$d%%</string>
+    <string name="slider_reverb_size">Андозаи толор: %1$d%%</string>
+    <string name="slider_warmth">Гармии овоз: %1$+.1f дБ</string>
+    <string name="slider_presence">Равшании нутқ: %1$+.1f дБ</string>
+    <string name="slider_compressor">Компрессор: %1$d%%</string>
+    <string name="slider_noise_gate">Коҳиши садои зиёдатӣ: %1$d дБ</string>
+    <string name="slider_fade_in">Оғози нарм: %1$.1f с</string>
+    <string name="slider_fade_out">Анҷоми нарм: %1$.1f с</string>
+
+    <string name="export_button_m4a">Содироти M4A</string>
+    <string name="export_button_wav">Содироти WAV</string>
+    <string name="export_working">Коркард ва нигоҳдорӣ: %1$d%%</string>
+    <string name="export_done">Тайёр! Дар Музыка/Microphone нигоҳ дошта шуд</string>
+    <string name="export_failed">Хатогӣ ҳангоми содирот</string>
+    <string name="seek_back">Ба қафо 5 сония</string>
+    <string name="seek_forward">Ба пеш 5 сония</string>
+
+    <string name="library_empty">Ҳанӯз сабт нест. Дар бахши «Микрофон» «Оғози сабт»-ро пахш кунед.</string>
+    <string name="library_open_studio">Кушодан дар студия</string>
+    <string name="library_delete_confirm">Сабти «%1$s» тоза карда шавад?</string>
+    <string name="library_rename_title">Номи нави сабт</string>
+    <string name="default_project_title">Сабт %1$s</string>
+
+    <string name="settings_language">Забони барнома</string>
+    <string name="lang_system">Мувофиқи низом</string>
+    <string name="lang_tg">Тоҷикӣ</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+    <string name="settings_export_format">Формати пешфарзи содирот</string>
+    <string name="settings_mic_source">Манбаи микрофон</string>
+    <string name="mic_auto">Худкор (тавсияшаванда)</string>
+    <string name="mic_unprocessed">Сигнали тоза (Unprocessed)</string>
+    <string name="mic_voice">Барои нутқ (Voice)</string>
+    <string name="settings_about">Дар бораи барнома</string>
+    <string name="settings_version">Нусхаи %1$s</string>
+    <string name="settings_credits">Садоҳои зиндаи табиат: моликияти умумӣ / CC0 (Wikimedia Commons).</string>
+
+    <string name="updates_title">Навсозиҳои барнома</string>
+    <string name="updates_check">Санҷидани навсозӣ</string>
+    <string name="updates_checking">Дар ҳоли санҷиш…</string>
+    <string name="updates_up_to_date">Нусхаи охирин насб шудааст (%1$s)</string>
+    <string name="updates_available">Нусхаи %1$s дастрас аст</string>
+    <string name="updates_download">Боргирӣ ва насб</string>
+    <string name="updates_downloading">Боргирии навсозӣ: %1$d%%</string>
+    <string name="updates_verifying">Санҷиши имзо ва SHA-256…</string>
+    <string name="updates_installing">Насби навсозӣ…</string>
+    <string name="updates_installed">Нусхаи %1$s насб шуд</string>
+    <string name="updates_failed">Навсозии барнома муяссар нашуд</string>
+    <string name="updates_permission">Дар танзимоти Android насбкуниро аз ин манбаъ иҷозат диҳед</string>
+    <string name="updates_open_settings">Кушодани танзимот</string>
+    <string name="updates_stage_announce">Навсозӣ: %1$s</string>
+
+    <string name="chan_recording">Сабти овоз</string>
+    <string name="chan_export">Содироти аудио</string>
+    <string name="chan_updates">Навсозиҳои барнома</string>
+    <string name="notif_recording_active">Сабт аз микрофон идома дорад</string>
+    <string name="notif_export_title">Нигоҳдории сабт…</string>
+    <string name="notif_export_done">Аудио бомуваффақият нигоҳ дошта шуд</string>
+    <string name="notif_update_downloading">Боргирии навсозии %1$s</string>
+    <string name="notif_update_verify">Санҷиши файли навсозӣ…</string>
+    <string name="notif_update_permission">Барои насб иҷозат лозим аст</string>
+    <string name="notif_update_percent">%1$d%%</string>
+</resources>
